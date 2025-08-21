@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Dashboard</h2>
+<p>Last workout type: {{ last }}</p>
+<form method="post">
+  Workout Type: <input type="text" name="workout_type"><br>
+  Duration (steps/hours): <input type="text" name="duration"><br>
+  <button type="submit">Log Workout</button>
+</form>
+{% endblock %}

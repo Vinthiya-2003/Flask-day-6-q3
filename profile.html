@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Update Profile</h2>
+<form method="post">
+  Current Password: <input type="password" name="current_pw"><br>
+  New Password: <input type="password" name="new_pw"><br>
+  <button type="submit">Update</button>
+</form>
+{% endblock %}
